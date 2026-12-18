@@ -18,14 +18,14 @@ export function WelcomeScreen({
   return (
     <div className="animate-fade-up mx-auto flex w-full max-w-3xl flex-col gap-8 px-4 py-8 sm:py-14">
       <header className="flex flex-col items-center text-center">
-        <Logo size={72} className="drop-shadow-sm" />
+        <Logo size={72} className="drop-shadow-sm" priority />
         <p className="mt-3 text-sm font-medium text-primary">OrangBot · Modern AI Assistant</p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight text-balance text-ink sm:text-4xl">
           How can I help you today?
         </h1>
         <p className="mt-3 max-w-xl text-[0.95rem] leading-relaxed text-balance text-muted">
           A live demo of a business chatbot powered by Google Gemini. Pick an assistant: each one answers from its own
-          knowledge base (RAG) and shows the sources it used. Ask in English or French.
+          knowledge base (RAG). Ask in English or French.
         </p>
       </header>
 

@@ -50,7 +50,7 @@ export function AboutPanel({ open, onClose }: { open: boolean; onClose: () => vo
               <a href="https://andromeda-italia.vercel.app/">Andromeda website</a>. Table requests are simulated only.
             </li>
             <li>
-              <strong>Luma Atelier</strong> — a fictional jewellery e-shop. Products, prices and policies are demo data.
+              <strong>Luma Atelier</strong> — a minimalist jewellery e-shop: product advice, comparisons, shipping, returns and care.
             </li>
           </ul>
           <h3>How it works</h3>
@@ -58,8 +58,7 @@ export function AboutPanel({ open, onClose }: { open: boolean; onClose: () => vo
             <li>Knowledge documents are split into chunks and embedded with Gemini embeddings at build time (static, versioned index).</li>
             <li>Each question is embedded and compared only with the selected assistant&apos;s chunks (cosine similarity, relevance threshold).</li>
             <li>The best excerpts are sent to Gemini with a server-side system prompt; the answer is streamed back.</li>
-            <li>The sources shown under each answer are exactly the excerpts given to the model.</li>
-          </ol>
+                      </ol>
           <h3>Stack</h3>
           <p>Next.js (App Router) · React · TypeScript · Tailwind CSS · Google Gemini API (@google/genai) · React Markdown · LocalStorage.</p>
           <h3>Limits</h3>

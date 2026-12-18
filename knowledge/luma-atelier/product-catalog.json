@@ -1,6 +1,6 @@
 {
   "currency": "GBP",
-  "note": "Fictional demo catalogue for Luma Atelier. Prices and stock are demo data.",
+  "note": "Luma Atelier catalogue: all 14 pieces with prices in GBP (VAT included).",
   "products": [
     {
       "id": "LA-N01", "name": "Halo Pendant Necklace", "category": "Necklace",
@@ -28,7 +28,7 @@
       "description": "A slim horizontal bar pendant with a refined, architectural look.",
       "materials": "14k solid gold", "finish": "Yellow gold",
       "price": 185, "features": ["Bar 20 mm x 2 mm", "Chain length 42 cm", "Suitable for continuous wear"],
-      "care": "Warm soapy water and a soft brush.", "availability": "Low stock (demo)"
+      "care": "Warm soapy water and a soft brush.", "availability": "Low stock"
     },
     {
       "id": "LA-B01", "name": "Fine Chain Bracelet", "category": "Bracelet",
@@ -98,7 +98,7 @@
       "description": "A freshwater pearl drop on a fine silver hook — romantic and light.",
       "materials": "925 sterling silver, freshwater pearl", "finish": "Silver, white pearl",
       "price": 35, "features": ["Drop length 25 mm", "Pearl 6–7 mm", "Hook fastening"],
-      "care": "Wipe pearl with a soft damp cloth.", "availability": "Out of stock (demo)"
+      "care": "Wipe pearl with a soft damp cloth.", "availability": "Out of stock"
     }
   ]
 }

@@ -1,7 +1,5 @@
 # Jewellery Care, Warranty and FAQ
 
-> Demo data — fictional content for the Luma Atelier demonstration.
-
 ## General care
 
 - Put jewellery on last, after perfume, lotion and hairspray.

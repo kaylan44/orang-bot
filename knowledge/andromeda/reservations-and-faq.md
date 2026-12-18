@@ -24,7 +24,7 @@ Demo data — fictional: guests are asked to cancel or change a booking at least
 ## Frequently asked questions
 
 ### Do you have vegetarian options?
-Several featured dishes contain no meat or fish according to their listed ingredients (Margherita Classica, Cacio e Pepe, Gnocchi alla Sorrentina, Tagliatelle al Tartufo), but the restaurant does not label dishes as vegetarian. See the Menu document.
+Several featured dishes contain no meat or fish according to their listed ingredients (Margherita Classica £14, Cacio e Pepe £16, Gnocchi alla Sorrentina £15, Tagliatelle al Tartufo £22), but the restaurant does not label dishes as vegetarian. See the Menu document.
 
 ### Do you have gluten-free options?
 No gluten-free dish is documented. Guests should ask the restaurant directly.

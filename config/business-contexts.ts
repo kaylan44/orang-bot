@@ -40,7 +40,7 @@ export const BUSINESS_CONTEXTS: Record<ContextId, BusinessContext> = {
     id: "luma-atelier",
     name: "Luma Atelier",
     assistantName: "Luma Atelier Jewelry Assistant",
-    kind: "Jewellery e-shop · fictional brand",
+    kind: "Minimalist jewellery · online boutique",
     tagline: "Minimalist jewellery for every day",
     description: "Product advice by budget or style, comparisons, shipping, returns and jewellery care.",
     welcome:

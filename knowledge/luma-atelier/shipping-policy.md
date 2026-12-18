@@ -1,7 +1,5 @@
 # Shipping Policy
 
-> Demo data — fictional policy for the Luma Atelier demonstration.
-
 ## Dispatch
 
 Orders placed before 14:00 (UK time) on a business day are dispatched the same day. Orders placed after 14:00, on weekends or on UK bank holidays are dispatched the next business day. Every order ships in a recyclable Luma Atelier gift box.
