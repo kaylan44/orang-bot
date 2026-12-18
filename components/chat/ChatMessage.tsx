@@ -4,9 +4,9 @@ import { AlertCircle, CircleStop } from "lucide-react";
 import { BUSINESS_CONTEXTS } from "@/config/business-contexts";
 import type { ChatMessage as Message, ContextId } from "@/types/chat";
 import { ContextIcon } from "@/components/context/ContextIcon";
+import { Logo } from "@/components/ui/Logo";
 import { Markdown } from "./Markdown";
 import { MessageActions } from "./MessageActions";
-import { SourceReferences } from "./SourceReferences";
 
 function TypingIndicator() {
   return (
@@ -46,7 +46,16 @@ export function ChatMessage({
 
   return (
     <div className="animate-fade-up flex gap-3">
-      <ContextIcon id={contextId} className="mt-0.5 size-8 rounded-full ring-1 ring-line" iconClassName="size-3.5" />
+      <div className="relative mt-0.5 size-9 shrink-0" aria-hidden>
+        <span className="flex size-9 items-center justify-center rounded-full bg-surface ring-1 ring-line">
+          <Logo size={28} />
+        </span>
+        <ContextIcon
+          id={contextId}
+          className="absolute -right-1 -bottom-1 size-[18px] rounded-full ring-2 ring-bg"
+          iconClassName="size-2.5"
+        />
+      </div>
       <div className="min-w-0 flex-1">
         <p className="sr-only">{ctx.assistantName} said:</p>
         <div className="rounded-2xl rounded-tl-md border border-line bg-surface px-4 py-3 shadow-soft">
@@ -61,7 +70,6 @@ export function ChatMessage({
               <CircleStop className="size-3.5" /> Generation stopped
             </p>
           )}
-          {!isStreaming && <SourceReferences sources={message.sources} retrieval={message.retrieval} />}
         </div>
         {!isStreaming && <MessageActions content={message.content} onRegenerate={onRegenerate} disabled={busy} />}
       </div>

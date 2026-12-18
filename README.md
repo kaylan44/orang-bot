@@ -18,7 +18,7 @@ OrangBot is one chat application that can switch between two business contexts:
 | Assistant | Business | Knowledge |
 |---|---|---|
 | 🍝 **Andromeda Restaurant Assistant** | Italian restaurant in London (an existing portfolio project) | Public information from [andromeda-italia.vercel.app](https://andromeda-italia.vercel.app/), plus clearly labelled demo data for missing policies |
-| 💍 **Luma Atelier Jewelry Assistant** | Fictional jewellery e-shop | Fictional catalogue (14 products), shipping, returns, payment, care and warranty documents |
+| 💍 **Luma Atelier Jewelry Assistant** | Minimalist jewellery e-shop | Catalogue (14 products), shipping, returns, payment, care and warranty documents |
 
 Each assistant has its own system prompt, knowledge base, welcome message, suggestions and business rules. Conversations are tied to one context and never mix documents.
 
@@ -28,7 +28,6 @@ This is a demo, not a SaaS: no authentication, no database, no payments, no admi
 
 - **Real Gemini integration** with the official `@google/genai` SDK, server-side only.
 - **RAG**: documents are chunked, embedded with Gemini embeddings and searched by cosine similarity — strictly within the selected context, with a relevance threshold.
-- **Sources** shown under each answer — exactly the chunks sent to the model.
 - **Streaming** responses (NDJSON over a `ReadableStream`), with a **Stop** button (request abort end-to-end).
 - **Copy** and **Regenerate** (re-runs retrieval and generation for the same question).
 - **Business behaviours**:
@@ -67,7 +66,7 @@ lib/
   chat-validation.ts       Request validation (context whitelist, roles, sizes)
   rag/ingestion.ts         Loading + chunking (Markdown sections, one chunk per product)
   rag/embeddings.ts        Gemini embeddings, normalisation, cosine
-  rag/retrieval.ts         Semantic search + BM25 keyword fallback, sources
+  rag/retrieval.ts         Semantic search + BM25 keyword fallback, pinned reference chunks
   rag/prompts.ts           Server-side system prompts and grounded message
   storage.ts               LocalStorage persistence with validation
 scripts/build-index.ts     Builds knowledge/index/*.json
@@ -86,7 +85,8 @@ tests/                     Vitest: RAG, isolation, validation, route streaming/e
    - The question (plus the previous user turn, for follow-ups) is embedded with `RETRIEVAL_QUERY` — one API call per message.
    - Top 5 chunks above a cosine threshold (0.58, calibrated on relevant vs. off-topic questions) are passed to Gemini inside the user turn, with the context's server-side system prompt.
    - If no chunk is relevant enough, the model is told so and must say it doesn't have the information.
-3. **Sources**: the labels of the chunks actually sent are streamed first and displayed under the answer.
+3. **Pinned reference**: the full menu (Andromeda) and the product/price overview (Luma Atelier) are always added to the retrieved chunks, so any dish or product the model mentions comes with its exact price.
+4. The labels of the chunks sent to the model are streamed in a `meta` event (not displayed in the UI, useful for debugging).
 
 ### Why a static index?
 
@@ -159,9 +159,8 @@ Edit files in `knowledge/<context>/`, then run `npm run index`. `npm test` fails
 - The free Gemini tier has low quotas; the UI shows a clear message when they are reached.
 - Conversations live only in the browser (LocalStorage): no sync across devices.
 - Andromeda: the website publishes only 6 featured dishes (out of "80+"), no allergens and no reservation policy. Missing policies are marked as **demo data** in the knowledge base; the assistant says when information is unavailable.
-- Luma Atelier is entirely fictional.
 - Reservations and orders are simulations — nothing is ever booked, ordered or paid.
-- LLM answers can still be wrong; sources are displayed so they can be checked.
+- LLM answers can still be wrong.
 
 ---
 

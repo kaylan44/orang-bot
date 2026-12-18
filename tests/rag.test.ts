@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { loadContextChunks, splitMarkdown } from "@/lib/rag/ingestion";
-import { getIndex, keywordSearch, toSources } from "@/lib/rag/retrieval";
+import { getIndex, keywordSearch, toSources, withPinned } from "@/lib/rag/retrieval";
 import { buildGroundedMessage } from "@/lib/rag/prompts";
 
 const top = (ctx: "andromeda" | "luma-atelier", q: string) => keywordSearch(getIndex(ctx), q);
@@ -38,6 +38,20 @@ describe("context isolation", () => {
   it("jewellery questions find nothing in the restaurant index", () => {
     expect(top("andromeda", "sterling silver necklace bracelet earrings")).toHaveLength(0);
     expect(top("luma-atelier", "Margherita pizza lasagne")).toHaveLength(0);
+  });
+});
+
+describe("pinned reference chunks", () => {
+  it("always adds the full menu / catalogue overview, once", () => {
+    const menu = withPinned("andromeda", top("andromeda", "What do you recommend for dinner?"));
+    const pinned = menu.filter((c) => c.section === "Full menu with prices");
+    expect(pinned).toHaveLength(1);
+    for (const dish of ["Margherita Classica", "Diavola Nera", "Cacio e Pepe", "Tagliatelle al Tartufo", "Gnocchi alla Sorrentina", "Lasagne della Nonna"]) {
+      expect(pinned[0].text).toMatch(new RegExp(`${dish} \\|[^\\n]*£\\d+`));
+    }
+    const luma = withPinned("luma-atelier", []);
+    expect(luma.map((c) => c.section)).toEqual(["All products and prices"]);
+    expect(luma[0].text).not.toMatch(/fictional|demo/i);
   });
 });
 

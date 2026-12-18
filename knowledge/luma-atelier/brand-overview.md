@@ -1,7 +1,5 @@
 # Brand Overview
 
-> Luma Atelier is a FICTIONAL jewellery brand created for this demonstration. All products, prices and policies are demo data, not those of a real company.
-
 ## About Luma Atelier
 
 Luma Atelier is an online jewellery boutique offering minimalist, contemporary pieces designed to be worn every day. The collection combines recycled sterling silver, gold vermeil, gold-plated brass and natural stones and freshwater pearls.
@@ -28,4 +26,4 @@ Customers browse the online catalogue, add pieces to their basket and pay at che
 
 ## Contact
 
-Customer service (demo): hello@luma-atelier.example — Monday to Friday, 9:00–18:00 (UK time). Replies within 1 business day.
+Customer service is available through the contact form on the website — Monday to Friday, 9:00–18:00 (UK time). Replies within 1 business day.

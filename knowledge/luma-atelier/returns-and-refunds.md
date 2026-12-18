@@ -1,7 +1,5 @@
 # Returns and Refunds
 
-> Demo data — fictional policy for the Luma Atelier demonstration.
-
 ## Return window
 
 Customers can return unworn items within 30 days of delivery for a full refund.
