@@ -1,0 +1,104 @@
+{
+  "currency": "GBP",
+  "note": "Fictional demo catalogue for Luma Atelier. Prices and stock are demo data.",
+  "products": [
+    {
+      "id": "LA-N01", "name": "Halo Pendant Necklace", "category": "Necklace",
+      "description": "A delicate open circle pendant on a fine chain — a minimalist everyday piece.",
+      "materials": "925 sterling silver", "finish": "Polished silver",
+      "price": 55, "features": ["Chain length 42 cm with 5 cm extender", "Pendant diameter 12 mm", "Lobster clasp"],
+      "care": "Polish with a soft cloth; avoid water and perfume.", "availability": "In stock"
+    },
+    {
+      "id": "LA-N02", "name": "Solene Pearl Necklace", "category": "Necklace",
+      "description": "A single freshwater pearl suspended on a fine gold chain — elegant for weddings and evenings.",
+      "materials": "Gold vermeil (18k gold on 925 sterling silver), freshwater pearl", "finish": "Yellow gold, white pearl",
+      "price": 89, "features": ["Pearl size 7–8 mm", "Chain length 45 cm", "Each pearl is unique"],
+      "care": "Wipe pearl with a soft damp cloth; keep away from perfume.", "availability": "In stock"
+    },
+    {
+      "id": "LA-N03", "name": "Lune Crescent Necklace", "category": "Necklace",
+      "description": "A small crescent moon charm — playful and easy to layer.",
+      "materials": "Gold-plated brass (18k gold, 0.5 micron)", "finish": "Yellow gold",
+      "price": 39, "features": ["Chain length 40 cm with 5 cm extender", "Charm 10 mm", "Nickel-free"],
+      "care": "Dry cloth only; remove before showering.", "availability": "In stock"
+    },
+    {
+      "id": "LA-N04", "name": "Iris Bar Necklace", "category": "Necklace",
+      "description": "A slim horizontal bar pendant with a refined, architectural look.",
+      "materials": "14k solid gold", "finish": "Yellow gold",
+      "price": 185, "features": ["Bar 20 mm x 2 mm", "Chain length 42 cm", "Suitable for continuous wear"],
+      "care": "Warm soapy water and a soft brush.", "availability": "Low stock (demo)"
+    },
+    {
+      "id": "LA-B01", "name": "Fine Chain Bracelet", "category": "Bracelet",
+      "description": "An ultra-fine adjustable chain bracelet, made for stacking.",
+      "materials": "925 sterling silver", "finish": "Polished silver",
+      "price": 45, "features": ["Adjustable 16–19 cm", "Cable chain", "Lobster clasp"],
+      "care": "Polish with a soft cloth.", "availability": "In stock"
+    },
+    {
+      "id": "LA-B02", "name": "Ondine Bangle", "category": "Bracelet",
+      "description": "A smooth open bangle with a gentle wave — sculptural but subtle.",
+      "materials": "Gold vermeil (18k gold on 925 sterling silver)", "finish": "Yellow gold",
+      "price": 95, "features": ["Inner diameter 58 mm", "Open design, slightly flexible", "Width 3 mm"],
+      "care": "Dry cloth only; avoid water and perfume.", "availability": "In stock"
+    },
+    {
+      "id": "LA-B03", "name": "Perle Stretch Bracelet", "category": "Bracelet",
+      "description": "Small freshwater pearls on an elastic cord with a single silver bead.",
+      "materials": "Freshwater pearls, 925 sterling silver bead, elastic cord", "finish": "White pearl, silver",
+      "price": 49, "features": ["One size, fits 16–18 cm wrists", "Pearls 4–5 mm"],
+      "care": "Do not soak; roll on and off rather than stretching.", "availability": "In stock"
+    },
+    {
+      "id": "LA-B04", "name": "Atlas Link Bracelet", "category": "Bracelet",
+      "description": "A bolder oval-link chain bracelet with a statement toggle clasp.",
+      "materials": "Gold-plated brass (18k gold, 0.5 micron)", "finish": "Yellow gold",
+      "price": 59, "features": ["Length 18 cm", "Toggle clasp", "Links 8 mm"],
+      "care": "Dry cloth only; remove before washing hands.", "availability": "In stock"
+    },
+    {
+      "id": "LA-R01", "name": "Aria Signet Ring", "category": "Ring",
+      "description": "A modern oval signet ring that can be engraved with initials.",
+      "materials": "925 sterling silver", "finish": "Brushed silver",
+      "price": 69, "features": ["UK sizes J–Q", "Oval face 10 x 8 mm", "Engraving available (+£15)"],
+      "care": "Polish with a soft cloth.", "availability": "In stock"
+    },
+    {
+      "id": "LA-R02", "name": "Stella Stacking Ring", "category": "Ring",
+      "description": "A very thin band set with a single tiny white topaz — designed to be stacked.",
+      "materials": "Gold vermeil (18k gold on 925 sterling silver), white topaz", "finish": "Yellow gold",
+      "price": 59, "features": ["UK sizes J–Q", "Band width 1.2 mm", "White topaz 1.5 mm"],
+      "care": "Dry cloth only; remove before washing hands.", "availability": "In stock"
+    },
+    {
+      "id": "LA-R03", "name": "Maree Dome Ring", "category": "Ring",
+      "description": "A chunky polished dome ring with a contemporary, bold silhouette.",
+      "materials": "925 sterling silver", "finish": "High-polish silver",
+      "price": 79, "features": ["UK sizes J–Q", "Width 7 mm at the top", "Solid, weighty feel"],
+      "care": "Polish with a soft cloth.", "availability": "In stock"
+    },
+    {
+      "id": "LA-E01", "name": "Dot Stud Earrings", "category": "Earrings",
+      "description": "Tiny polished ball studs — the ultimate minimalist everyday earring.",
+      "materials": "14k solid gold", "finish": "Yellow gold",
+      "price": 85, "features": ["Ball 3 mm", "Butterfly backs", "Suitable for sensitive ears"],
+      "care": "Warm soapy water and a soft brush.", "availability": "In stock"
+    },
+    {
+      "id": "LA-E02", "name": "Celeste Hoop Earrings", "category": "Earrings",
+      "description": "Small chunky hoops for an easy, polished look.",
+      "materials": "Gold vermeil (18k gold on 925 sterling silver)", "finish": "Yellow gold",
+      "price": 65, "features": ["Diameter 14 mm", "Thickness 3 mm", "Hinged clicker closure"],
+      "care": "Dry cloth only; avoid water and perfume.", "availability": "In stock"
+    },
+    {
+      "id": "LA-E03", "name": "Goutte Pearl Drop Earrings", "category": "Earrings",
+      "description": "A freshwater pearl drop on a fine silver hook — romantic and light.",
+      "materials": "925 sterling silver, freshwater pearl", "finish": "Silver, white pearl",
+      "price": 35, "features": ["Drop length 25 mm", "Pearl 6–7 mm", "Hook fastening"],
+      "care": "Wipe pearl with a soft damp cloth.", "availability": "Out of stock (demo)"
+    }
+  ]
+}
